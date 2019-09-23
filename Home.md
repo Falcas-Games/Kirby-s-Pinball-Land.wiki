@@ -14,5 +14,15 @@ Our current aim is to recreate a videogame called Kirby's Pinball Land using SDL
 # Kirby's Pinball Land
 ![](https://github.com/Falcas-Games/Kirby-s-Pinball-Land/blob/master/Assets/title_for_header.jpg?raw=true) <br>
 Kirby's Pinball Land is a casual genre videogame wich was released in the 1993 being the third videogame of the saga Kirby. <br>
-Kirby's Pinball Land was released for the platform Game Boy.
+Kirby's Pinball Land was released for the platform Game Boy. <br> <br>
+**_We don't own any of the images, music or fx related with Kirby's Pinball Land I that are included in our wiki project. All the rights are reserved to HAL Laboratory as the fair owners of the game._**
+
+***
+
+# References
+* [Spriters Resource](https://www.spriters-resource.com)
+* [https://kirby.fandom.com](Kirby Fandom)
+***
+# Index Of Sections
+These are the 5 different sections in which we are going to structure our research and analysis of the videogame. Feel free to navigate through them:
 
