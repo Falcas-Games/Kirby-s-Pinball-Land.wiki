@@ -13,4 +13,6 @@ Our current aim is to recreate a videogame called Kirby's Pinball Land using SDL
 
 # Kirby's Pinball Land
 ![](https://github.com/Falcas-Games/Kirby-s-Pinball-Land/blob/master/Assets/title_for_header.jpg?raw=true) <br>
+Kirby's Pinball Land is a casual genre videogame wich was released in the 1993 being the third videogame of the saga Kirby. <br>
+Kirby's Pinball Land was released for the platform Game Boy.
 
