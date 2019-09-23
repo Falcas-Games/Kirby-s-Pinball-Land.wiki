@@ -21,7 +21,7 @@ Kirby's Pinball Land was released for the platform Game Boy. <br> <br>
 
 # References
 * [Spriters Resource](https://www.spriters-resource.com)
-* [https://kirby.fandom.com](Kirby Fandom)
+* [Kirby Fandom](https://kirby.fandom.com)
 ***
 # Index Of Sections
 These are the 5 different sections in which we are going to structure our research and analysis of the videogame. Feel free to navigate through them:
