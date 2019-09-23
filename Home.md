@@ -4,7 +4,7 @@ Our current aim is to recreate a videogame called Kirby's Pinball Land using SDL
 
 <br>
 
-<b>RedDot is formed by 4 members:
+<b>Falcas Studio is formed by 2 members:
 <br>
 * Bernat Casañas Masip. Github User: @BernatCasanas. Responsibility: Not defined
 * Arnau Falgueras García de Atocha. Github User: @Arnau77. Responsibility: Not defined
